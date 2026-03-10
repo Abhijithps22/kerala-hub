@@ -96,7 +96,7 @@ export default function Header({ onLocationSelect, selectedLocation, companyCoun
           </div>
         </div>
       </div>
-      <div className="header-right">
+      {/* <div className="header-right">
         <button 
           className="refresh-btn" 
           onClick={onRefresh} 
@@ -107,13 +107,13 @@ export default function Header({ onLocationSelect, selectedLocation, companyCoun
             <span className="refresh-spinner" />
           ) : (
             <>
-              {/* <span className="refresh-text">Get More Companies</span> */}
+              <span className="refresh-text">Get More Companies</span>
             </>
           )}
 
 
         </button>
-      </div>
+      </div> */}
     </header>
   );
 }
