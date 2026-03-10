@@ -96,8 +96,8 @@ export default function Header({ onLocationSelect, selectedLocation, companyCoun
           </div>
         </div>
       </div>
-      {/* <div className="header-right">
-        <button 
+      <div className="header-right">
+        {/* <button 
           className="refresh-btn" 
           onClick={onRefresh} 
           disabled={isRefreshing}
@@ -112,8 +112,8 @@ export default function Header({ onLocationSelect, selectedLocation, companyCoun
           )}
 
 
-        </button>
-      </div> */}
+        </button> */}
+      </div>
     </header>
   );
 }
