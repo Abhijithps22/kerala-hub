@@ -107,7 +107,7 @@ export default function Header({ onLocationSelect, selectedLocation, companyCoun
             <span className="refresh-spinner" />
           ) : (
             <>
-              <span className="refresh-text">Get More Companies</span>
+              {/* <span className="refresh-text">Get More Companies</span> */}
             </>
           )}
 
